@@ -1,0 +1,44 @@
+.preview {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--bg-primary);
+  border-left: 1px solid var(--border-color);
+}
+
+.preview-header {
+  height: 40px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+}
+
+.preview-header h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.preview-content {
+  flex: 1;
+  overflow: hidden;
+}
+
+.preview-content > div {
+  height: 100%;
+}
+
+/* Make SandpackPreview fill the area */
+.sp-layout, .sp-preview-layout, .sp-stack, .sp-preview {
+  height: 100% !important;
+}
+
+@media (max-width: 768px) {
+  .preview {
+    border-left: none;
+    border-top: 1px solid var(--border-color);
+  }
+}
+
